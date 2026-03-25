@@ -16,7 +16,6 @@ AI 말벗이 페르소나 기반으로 공감 피드백을 제공합니다.
 ### 음성 처리
 - [[STT 기술 비교 (Whisper vs Azure vs Web Speech API)]]
 - [[Azure SDK 실시간 스트리밍 STT]]
-- [[WebSocket STT 구조]]
 - [[TTS 파이프라인 및 Redis 캐싱]]
 
 ### AI 파이프라인
