@@ -24,8 +24,8 @@ AI 말벗이 페르소나 기반으로 공감 피드백을 제공합니다.
 
 ### 알람 & 푸시
 - [[APScheduler 알람 스케줄러]]
-- [[Web Push 알림 구현 (VAPID + push_subscriptions)]]
-- [[Service Worker 개념]]
+- [[Web Push 알림 구현 (VAPID · pywebpush)]]
+- [[Service Worker Lifecycle]]
 
 ### 인프라 & 배포
 - [[Docker 구성]]
