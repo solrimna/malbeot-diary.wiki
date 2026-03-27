@@ -27,6 +27,9 @@ AI 말벗이 페르소나 기반으로 공감 피드백을 제공합니다.
 - [[Web Push 알림 구현 (VAPID · pywebpush)]]
 - [[Service Worker Lifecycle]]
 
+- [[링크가 걸리는 창]]
+
+
 ### 인프라 & 배포
 - [[Docker 구성]]
 - [[AWS EC2 배포 가이드]]
