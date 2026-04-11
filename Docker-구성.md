@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>🐳 Docker 구성</h1>
 <blockquote>
-<p>관련 문서: [[AWS EC2 배포 가이드 &amp; CI-CD]] | [[자주 겪은 오류 모음]]</p>
+<p>관련 문서: [[AWS EC2 배포 가이드 &amp; CI-CD]]</p>
 </blockquote>
 <hr>
 <h2>컨테이너 구성</h2>
