@@ -2,7 +2,7 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>🚀 AWS EC2 배포 가이드 &amp; CI/CD</h1>
 <blockquote>
-<p>관련 문서: [[Docker 구성]] | [[자주 겪은 오류 모음]]</p>
+<p>관련 문서: [[Docker 구성]]</p>
 </blockquote>
 <hr>
 <h2>1. Docker 설치</h2>
@@ -83,7 +83,7 @@ docker compose up -d
 <blockquote>
 <p>⚠️ nginx.conf에 <code>/.well-known/acme-challenge/</code> location 블록과<br>
 docker-compose.yml에 certbot 볼륨 마운트가 없으면 인증이 실패한다.<br>
-→ [[Docker 구성]] 참고 / 자세한 트러블슈팅은 [[자주 겪은 오류 모음]] 참고</p>
+</p>
 </blockquote>
 <hr>
 <h2>4. GitHub Actions CI/CD</h2>
@@ -116,7 +116,7 @@ EC2_SSH_KEY | EC2 접속용 SSH 개인키 (PEM 파일 전체 내용)
 </body>
 </html># 🚀 AWS EC2 배포 가이드 & CI/CD
 
-> 관련 문서: [[Docker 구성]] | [[자주 겪은 오류 모음]]
+> 관련 문서: [[Docker 구성]]
 
 ---
 
@@ -211,8 +211,6 @@ docker compose up -d
 
 > ⚠️ nginx.conf에 `/.well-known/acme-challenge/` location 블록과  
 > docker-compose.yml에 certbot 볼륨 마운트가 없으면 인증이 실패한다.  
-> → [[Docker 구성]] 참고 / 자세한 트러블슈팅은 [[자주 겪은 오류 모음]] 참고
-
 ---
 
 ## 4. GitHub Actions CI/CD
