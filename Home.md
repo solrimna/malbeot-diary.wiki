@@ -10,7 +10,10 @@
 사용자가 하루의 감정과 경험을 텍스트 또는 음성으로 기록하면,  
 AI 말벗이 페르소나 기반으로 공감 피드백을 제공합니다.
 
-라이브 데모: https://malbeot.duckdns.org/
+~~라이브 데모: https://malbeot.duckdns.org/~~
+
+멋사 팀 프로젝트 완료 이후 개인 프로젝트로 변경하여, 추가 작업 진행 중에 있습니다 
+url : https://github.com/solrimna/malbeot-diary-v2
 
 ---
 ## 📚 Wiki 목차
